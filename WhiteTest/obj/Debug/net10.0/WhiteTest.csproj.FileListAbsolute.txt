@@ -1,0 +1,15 @@
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\bin\Debug\net10.0\WhiteTest.exe
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\bin\Debug\net10.0\WhiteTest.deps.json
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\bin\Debug\net10.0\WhiteTest.runtimeconfig.json
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\bin\Debug\net10.0\WhiteTest.dll
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\bin\Debug\net10.0\WhiteTest.pdb
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\obj\Debug\net10.0\WhiteTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\obj\Debug\net10.0\WhiteTest.AssemblyInfoInputs.cache
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\obj\Debug\net10.0\WhiteTest.AssemblyInfo.cs
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\obj\Debug\net10.0\WhiteTest.csproj.CoreCompileInputs.cache
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\obj\Debug\net10.0\WhiteTest.dll
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\obj\Debug\net10.0\refint\WhiteTest.dll
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\obj\Debug\net10.0\WhiteTest.pdb
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\obj\Debug\net10.0\WhiteTest.genruntimeconfig.cache
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\obj\Debug\net10.0\ref\WhiteTest.dll
+C:\Users\yahin\Desktop\Мухина\WhiteTest\WhiteTest\obj\Debug\net10.0\WhiteTest.csproj.Up2Date
